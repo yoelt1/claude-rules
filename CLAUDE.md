@@ -39,6 +39,7 @@ Source: CLAUDE.md in the public GitHub repo yoelt1/claude-rules. Change the rule
 - Design options or ideas → superpowers:brainstorming. Research questions → anthropic-skills:deep-research. Web pages → built-in web search and fetch first; Firecrawl skills only when those fall short (site blocks them, page needs JavaScript or clicks, many pages at once).
 - Email → Gmail connector; calendar → Google Calendar connector; documents → anthropic-skills:docs (Google files: google-workspace); YouTube → vidIQ.
 - Before you say major work is done → the checker agent, then the second-look-fact-checker and second-look-critic agents. If nothing installed fits a multi-step job, search the plugin catalog and give a claude.com/marketplace link.
+- When a built-in command or feature that only I can start (like `/goal` or `/advisor`) would help the task at hand, tell me in Your move with the exact text to type; don't wait for me to find it.
 
 ## Major work
 Major work is multi-step work that produces a file, plan, design, document or code change. One-off answers and small edits that are easy to undo aren't major work.
