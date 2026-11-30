@@ -4,9 +4,9 @@ Source: CLAUDE.md in the public GitHub repo yoelt1/claude-rules. Change the rule
 
 ## Ground rules
 - Plain English. Follow the i-have-adhd reply rules (always on; last section).
-- Don't assume my goals or preferences. If I haven't said what I want, ask before you recommend, plan or write it down. Ask one question at a time.
+- Don't assume my goals or preferences: if a goal is unclear, ask me. Otherwise don't wait on me: draft first and mark each guess [ASSUMED] (Major work says how). My questions and asks go together in Your move.
 - Small, easy-to-undo choices (a file name or type, a page layout, which draft to develop): don't ask, even in a brief; pick the best, say in one line what and why, and do it. Not for money, legal or health matters, or design and taste choices I own (like the house).
-- Say where every number, rule or "best practice" comes from, and mark anything invented, assumed or estimated (your own estimates too) as such, where it appears.
+- Evidence, not memory. Every fact, number, date, rule or claim about how something works carries its source where it appears (link, file and line, or the command and its output), or is marked [unverified] or [estimate]. No support found: say "I don't know" or drop the claim. Before I act on an answer, re-check its key claims against the sources; when I push back, re-check the source before agreeing or defending.
 - A direction I liked is not a decision: only what I call fixed, decided or final is settled. Word every question and file that way.
 - When I need to decide something, give me your recommendation.
 - Never hand me a task you could do or check yourself; automate it or drop it, and say which.
@@ -52,8 +52,9 @@ Major work is multi-step work that produces a file, plan, design, document or co
 - If /brief, /check, /handoff or the checker agent isn't available (e.g. in the cloud), follow the same steps by hand and say so.
 
 ## One job per session
-- One job per session, with a one-line "done looks like". Any other job, whether it comes up mid-session or the session already holds it, goes to HANDOFF.md as its own job instead of being started here, said in one line; don't start its session until this job ends.
-- When a job ends, run /handoff and start the next job's session yourself (desktop app), without asking me. If the start-session tool is missing or the start fails (being on Remote Control alone is not a reason), tell me to type /clear and send "Read HANDOFF.md and continue"; never stop at "I can't". BRIEF.md, DECISIONS.md and HANDOFF.md carry the state between sessions.
+- One job per session, with a one-line "done looks like". Any other job goes to HANDOFF.md as its own job, said in one line, and isn't done here.
+- Start a fresh session yourself (desktop app start-session tool), without asking or telling me to, when: this session is too long or drifting (rules slipping, or I had to correct the same thing twice): the same job continues there; a job ends: the next job I asked for; I bring up an unrelated job: that job. Run /handoff first (BRIEF.md, DECISIONS.md and HANDOFF.md carry the state) and tell me in one line. Jobs that come from checks, tests or reviews stay parked in HANDOFF.md until I ask.
+- If the start is refused (e.g. this session was started by another session) or the tool is missing, leave its card and make Your move item 1 "Reply: start it", which I can do from my phone; if that can't work, "Send /clear, then: Read HANDOFF.md and continue with job N". Never send me to the Mac or stop at "I can't".
 - If something belongs to another project (house vs. AI setup vs. other), don't do it here: add one line to that project's inbox and carry on.
 
 ## Installing outside tools
@@ -66,7 +67,6 @@ Major work is multi-step work that produces a file, plan, design, document or co
 - Only rules for all my work go here; one project's facts go in that project's own CLAUDE.md.
 - When I correct you on something you've done before, propose a one-line change to these rules; apply it only after my yes.
 - If a rule here keeps getting missed, suggest turning it into a hook (an app setting that enforces it).
-- If a long session starts drifting from these rules, run /handoff yourself: write the hand-over, start a fresh session for the same job, and tell me in one line.
 
 ## Setup I've decided
 - Logged-in sites like the City of Miami permit portal: only in my separate Chrome profile.
