@@ -13,9 +13,10 @@ My global rules for Claude Code, in one public file. No secrets live here.
   cloud sessions have them in every repo. The laptop files are the ones edited; my private
   workspace repo's weekly prune runs a check that flags any difference, and the copy here is
   then updated by pull request.
-- `session-start.sh`: a cloud session-start hook. It pulls the repo (fast-forward only) and
-  prints a short summary of `INBOX.md` and `OWNER-TODO.md` if the repo has them. It never
-  blocks or fails a session.
+- `session-start.sh`: a cloud session-start hook, the same script as the laptop's. In a folder
+  with `INBOX.md` or `OWNER-TODO.md` it updates the repo (fetch, then fast-forward only; a
+  branch with no upstream and no commits of its own moves to main) and prints a short summary
+  of both files. It never blocks or fails a session.
 - Reply style: the i-have-adhd plugin was used 25-30 Nov 2026 and is now off (owner, 30 Nov).
   `LICENSE-i-have-adhd` is its licence, kept for the record.
 
