@@ -6,8 +6,8 @@ My global rules for Claude Code, in one public file. No secrets live here.
 - `refresh-rules.sh`: a session-start hook. It downloads `CLAUDE.md`, and if it differs
   from `~/.claude/CLAUDE.md`, backs up the old copy to `~/.claude/backups/rules/` and
   installs the new one. It only downloads text; it never runs downloaded code.
-- `cloud-setup.sh`: run by my "My setup" cloud environment (rules, hook, 4 plugins:
-  superpowers, code-review-anthropics, firecrawl, claude-code-setup; the tools below;
+- `cloud-setup.sh`: run by my "My setup" cloud environment (rules, hook, 3 plugins:
+  code-review-anthropics, firecrawl, claude-code-setup; the tools below;
   session-start.sh).
 - `tools/`: copies of my laptop's /brief, /check and /handoff skills and checker agent, so
   cloud sessions have them in every repo. The laptop files are the ones edited; my private
