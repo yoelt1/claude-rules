@@ -5,7 +5,7 @@
 # 2. Installs refresh-rules.sh as a SessionStart hook in ~/.claude/settings.json.
 #    The cloud keeps a snapshot of this setup for up to ~7 days; the hook fetches newer
 #    rules each session (seen working 24 Nov: log line src=hook in ~/.claude/rules-refresh.log).
-# 3. Installs the 4 plugins the owner kept at the 22 Nov /doctor check, then
+# 3. Installs 3 plugins (4 kept at the 22 Nov /doctor check; superpowers off 3 Dec), then
 #    (step 4, removed 30 Nov) the i-have-adhd plugin. The old My setup
 #    script had this loop; without it, sessions started by other sessions got no
 #    plugins (tested 2026-11-23; workspace DECISIONS.md, job 14).
@@ -57,7 +57,8 @@ for name, matcher, timeout in [("refresh-rules.sh", None, 20), ("session-start.s
 json.dump(s, open(p, "w"), indent=2)
 PY
 
-for p in superpowers code-review-anthropics firecrawl claude-code-setup; do
+# superpowers removed 3 Dec 2026 (owner: "superpowers off", cut list "Yes, all 30").
+for p in code-review-anthropics firecrawl claude-code-setup; do
   claude plugin install "$p@anthropic-plugin-directory" >/dev/null 2>&1 || true
 done
 

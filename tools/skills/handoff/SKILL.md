@@ -11,7 +11,7 @@ One fixed file, `HANDOFF.md`, in the top folder of the project. Never anywhere e
 
 1. Finish or stop cleanly first. If a check, test or decision is half done, say so in the note; do not leave it implied.
 2. Log any decision not yet in `DECISIONS.md`.
-3. Write `HANDOFF.md` in the project's top folder, replacing the old one. 60 lines at most. Plain words. Sections, in this order:
+3. Write `HANDOFF.md` in the project's top folder, replacing the old one but keeping its `## How this file works` section word for word if it has one (it goes first). 60 lines at most. Plain words. Sections, in this order:
    - `## Goal`: one or two lines, in the user's words.
    - `## Done and checked`: what is finished, with the file path and how it was checked (test output, checker verdict).
    - `## Done, not checked`: finished but unverified. Say what would verify it.
@@ -21,12 +21,8 @@ One fixed file, `HANDOFF.md`, in the top folder of the project. Never anywhere e
    - `## Read first`: `BRIEF.md`, `DECISIONS.md`, and any other file the next session needs. Point to them; do not copy them.
 4. Leave out: the story of the session, tool output, anything already in `BRIEF.md` or `DECISIONS.md`, and conclusions with no file or evidence behind them.
 5. Read the file back to confirm it is there. Commit it with any finished work, following the project's rules for pushing and merging.
-6. Start the next job's session yourself when this session has a start-session tool (the desktop app's `start_session`). Do this when the user is on Remote Control too (the new session runs on the same computer as this one; worked once with Remote Control on, 24 Nov, job 15; if it fails, say so in step 7).
-   - Next job: the first job in HANDOFF.md that the user asked for and that is not done and not waiting on the user. Jobs that came from checks, tests or reviews stay parked until the user asks for them. If none is left, start nothing.
-   - Start a fresh session in the same project folder, without a worktree. Title: `<project> – job N: <short name>`. Brief: `Read HANDOFF.md and continue with job N.` plus one line on the goal.
-   - After it starts, make no more edits in this folder (one writing session per folder at a time).
-   - If the app shows a card for the user to start instead, say that one tap on the card starts it.
-7. Tell the user in two lines: the HANDOFF.md path as a link, and which job's session started, with its link (or why none started).
+6. Don't start a session yourself (owner, 3 Dec 2026). Next job: the first job in HANDOFF.md that is not done and not waiting on the user. When there is one and this session has a start-session tool (the desktop app's `start_session`), offer it as a card for the user to start (a proposal, not a start): same project folder, no worktree, title `<project> – job N: <short name>`, brief `Read HANDOFF.md and continue with job N.` plus one line on the goal. If none is left, offer nothing.
+7. Tell the user in two lines: the HANDOFF.md path as a link, and which job's card you offered (or why none).
 8. Only when there is no start-session tool (cloud, terminal): give the line to send, `Read HANDOFF.md and continue with job N.`, and how to get a fresh session (a new session in the same folder, or `/clear` in this one).
 
 ## Picking up (starting from a note)
