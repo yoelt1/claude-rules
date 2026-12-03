@@ -22,7 +22,7 @@ One fixed file, `HANDOFF.md`, in the top folder of the project. Never anywhere e
 4. Leave out: the story of the session, tool output, anything already in `BRIEF.md` or `DECISIONS.md`, and conclusions with no file or evidence behind them.
 5. Read the file back to confirm it is there. Commit it with any finished work, following the project's rules for pushing and merging.
 6. Start the next job's session yourself when this session has a start-session tool (the desktop app's `start_session`). Do this when the user is on Remote Control too (the new session runs on the same computer as this one; worked once with Remote Control on, 24 Nov, job 15; if it fails, say so in step 7).
-   - Next job: the first job in HANDOFF.md that is not done and not waiting on the user. If none is left, start nothing.
+   - Next job: the first job in HANDOFF.md that the user asked for and that is not done and not waiting on the user. Jobs that came from checks, tests or reviews stay parked until the user asks for them. If none is left, start nothing.
    - Start a fresh session in the same project folder, without a worktree. Title: `<project> – job N: <short name>`. Brief: `Read HANDOFF.md and continue with job N.` plus one line on the goal.
    - After it starts, make no more edits in this folder (one writing session per folder at a time).
    - If the app shows a card for the user to start instead, say that one tap on the card starts it.
