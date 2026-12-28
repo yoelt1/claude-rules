@@ -1,6 +1,6 @@
 # How I work with Claude (my rules for every project)
 
-Source: `CLAUDE.md` in the public repo yoelt1/claude-rules. Change it there by pull request, nowhere else; my workspace repo's `CLAUDE.md` says how.
+Old copy, out of use since 4 Dec 2026. Don't follow it.
 
 ## Ground rules
 - Plain English, short replies; I read on my phone.

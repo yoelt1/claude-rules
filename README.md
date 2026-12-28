@@ -1,8 +1,8 @@
 # claude-rules
 
-My global rules for Claude Code, in one public file. No secrets live here.
+**Out of use since 4 Dec 2026. Kept as history; don't change rules here and don't run these scripts.** The live rules are set elsewhere.
 
-- `CLAUDE.md`: the rules. This is the one source. Change them here, by pull request.
+- `CLAUDE.md`: the rules as they were until 4 Dec 2026.
 - `refresh-rules.sh`: a session-start hook. It downloads `CLAUDE.md`, and if it differs
   from `~/.claude/CLAUDE.md`, backs up the old copy to `~/.claude/backups/rules/` and
   installs the new one. It only downloads text; it never runs downloaded code.
@@ -20,7 +20,7 @@ My global rules for Claude Code, in one public file. No secrets live here.
 - Reply style: the i-have-adhd plugin was used 25-30 Nov 2026 and is now off (owner, 30 Nov).
   `LICENSE-i-have-adhd` is its licence, kept for the record.
 
-## Where the rules reach
+## Where the rules reached (until December 2026)
 
 - Laptop: `~/.claude/settings.json` runs `refresh-rules.sh` at every session start.
 - Cloud ("My setup" environment): its setup script is pasted once and never changes:
